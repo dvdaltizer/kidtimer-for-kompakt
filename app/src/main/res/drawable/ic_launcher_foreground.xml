@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kid timer: a dial with the black slice of time left, in Mudita's tile (mudita-app-icons: 2.3 unit lines, radius 16). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's tile: 2.3 units (3.4 px) line, radius 16. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <!-- The dial. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M54,37 A17,17 0 1 1 53.99,37 Z" />
+    <!-- The time left: a black slice from the top, anticlockwise, a little inside the dial. -->
+    <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="1" android:strokeLineJoin="round"
+        android:pathData="M54,54 L54,40.5 A13.5,13.5 0 0 0 42.31,60.75 Z" />
+</vector>

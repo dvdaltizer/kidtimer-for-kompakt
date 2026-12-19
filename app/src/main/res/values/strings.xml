@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/words.py from its one table of every language. Change the words there, not here. -->
+<resources>
+    <string name="app_name" translatable="false">Kid Timer</string>
+    <string name="label" translatable="false">Kid timer</string>
+    <string name="made_by_value" translatable="false">Slow Pixels (David Altizer)</string>
+    <string name="support_email" translatable="false">david@slowpixels.com</string>
+    <string name="coffee_address" translatable="false">slowpixels.com/coffee</string>
+    <string name="add_30" translatable="false">+30 s</string>
+    <!-- Screen title (about 20 letters), and read out for the black + key that adds another timer. -->
+    <string name="new_timer">New timer</string>
+    <!-- A length in whole minutes on a key, and what's left under the kid's disc. Short: a key holds about 8 letters. -->
+    <string name="length_min">%d min</string>
+    <!-- A length in seconds, the same way: 45 sec. Short. -->
+    <string name="length_sec">%d sec</string>
+    <!-- Read out for a length: so many minutes. -->
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <!-- Read out for a length: so many seconds. -->
+    <plurals name="seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <!-- Key (about 8 letters) beside 1 min, 2 min, 5 min...: opens a screen to type any length. -->
+    <string name="other">Other</string>
+    <!-- Read out for the Other key. -->
+    <string name="other_length">Other length</string>
+    <!-- Row and screen title: the timer's name, such as Bath or Shoes on. -->
+    <string name="name">Name</string>
+    <!-- Row and screen title: the tune that plays when the time is up. -->
+    <string name="sound">Sound</string>
+    <!-- Row and screen title: the little 8-bit picture (a bear, a train...) shown when the time is up. -->
+    <string name="character">Character</string>
+    <!-- Row label beside the volume bars and − / + keys. About 10 letters. -->
+    <string name="volume">Volume</string>
+    <!-- Read out for the − key beside the volume. -->
+    <string name="quieter">Quieter</string>
+    <!-- Read out for the + key beside the volume. -->
+    <string name="louder">Louder</string>
+    <!-- Read out for the volume, and shown in the header for a moment as the side keys change it. %1$s: a percentage, 40%. -->
+    <string name="volume_level">Volume %1$s</string>
+    <!-- Big black button: starts the timer and shows it to the children. -->
+    <string name="start">Start</string>
+    <!-- The name a timer gets when none is typed: Timer 1, Timer 2. -->
+    <string name="timer_n">Timer %d</string>
+    <!-- In big type (38 sp, about 10 letters) where a timer's countdown was, when its time is up. -->
+    <string name="row_times_up">Time\'s up</string>
+    <!-- The ringing notice's title, and read out for the disc when the time is up. -->
+    <string name="times_up">Time\'s up</string>
+    <!-- Read out as what tapping a running timer does: shows its kid screen again. -->
+    <string name="show_children">Show to the children</string>
+    <!-- After a running timer's name, beside its keys: when it ends. Short, it shares the line with the name. %1$s: a time, 7:45 PM. -->
+    <string name="ends_at">Ends %1$s</string>
+    <!-- The same, once it has ended. Short. -->
+    <string name="ended_at">Ended %1$s</string>
+    <!-- Black button that stops the sound and ends the timer. On Home it's a small key: about 8 letters. -->
+    <string name="stop">Stop</string>
+    <!-- Read out for a timer's +30 s key. %1$s: the timer's name. -->
+    <string name="add_30_to">Add 30 seconds to %1$s</string>
+    <!-- Read out for a timer's ✕ key. %1$s: the timer's name. -->
+    <string name="cancel_timer">Cancel %1$s</string>
+    <!-- Screen title: typing a timer's length on number keys. -->
+    <string name="time">Time</string>
+    <!-- Small, under the minutes being typed. -->
+    <string name="unit_min">min</string>
+    <!-- Small, under the seconds being typed. -->
+    <string name="unit_sec">sec</string>
+    <!-- Big black button under the number keys: keeps the length typed. -->
+    <string name="done">Done</string>
+    <!-- Read out for the ⌫ key: takes the last figure away. -->
+    <string name="delete">Delete</string>
+    <!-- Small outlined button at the top right of the Name screen. -->
+    <string name="save">Save</string>
+    <!-- A switch: the character makes its own sound (a meow, a choo-choo) before the tune. -->
+    <string name="character_sounds">Character sounds</string>
+    <!-- A tune: jungle animals and drums. -->
+    <string name="tune_jungle">Jungle</string>
+    <!-- A tune: farm animals. -->
+    <string name="tune_farm">Farm</string>
+    <!-- A tune played on a xylophone. -->
+    <string name="tune_xylophone">Xylophone</string>
+    <!-- A tune played by a wind-up music box. -->
+    <string name="tune_musicbox">Music box</string>
+    <!-- A cuckoo clock calling. -->
+    <string name="tune_cuckoo">Cuckoo clock</string>
+    <!-- A toy alarm clock's ring, friendly, not shrill. -->
+    <string name="tune_alarm">Toy alarm</string>
+    <!-- A smiling face. -->
+    <string name="pic_smiley">Smiley</string>
+    <!-- A teddy bear. -->
+    <string name="pic_bear">Bear</string>
+    <!-- A Tyrannosaurus rex, a friendly one. -->
+    <string name="pic_dinosaur">T-rex</string>
+    <!-- A koala. -->
+    <string name="pic_koala">Koala</string>
+    <!-- A cat. -->
+    <string name="pic_cat">Cat</string>
+    <!-- A dog. -->
+    <string name="pic_dog">Dog</string>
+    <!-- A butterfly. -->
+    <string name="pic_butterfly">Butterfly</string>
+    <!-- A shark, a friendly one. -->
+    <string name="pic_shark">Shark</string>
+    <!-- A space rocket. -->
+    <string name="pic_rocket">Rocket</string>
+    <!-- A steam train. -->
+    <string name="pic_train">Train</string>
+    <!-- A racing car. A short word a child knows. -->
+    <string name="pic_racecar">Race car</string>
+    <!-- A princess. -->
+    <string name="pic_princess">Princess</string>
+    <!-- In big type under the character when the time is up. A child reads it: cheerful and short. -->
+    <string name="all_done">All done!</string>
+    <!-- Read out for the disc. %1$s: what's left, such as 7 min. -->
+    <string name="time_left">%1$s left</string>
+    <!-- At the foot of the kid screen, two lines at most: how a grown-up leaves. It's the on-screen button with a padlock, not the phone's own power key. -->
+    <string name="grown_ups_hint">Grown-ups: hold the lock button top left</string>
+    <!-- In the same place while the lock button is held. -->
+    <string name="keep_holding">Keep holding…</string>
+    <!-- Read out for the padlock button at the top left. -->
+    <string name="lock_button">Lock button. Grown-ups hold it for three seconds to leave.</string>
+    <!-- Read out as an action on the lock button for a screen reader: leaves the kid screen at once. -->
+    <string name="leave">Leave</string>
+    <!-- Screen title, and read out for the i key in the header. -->
+    <string name="about">About</string>
+    <!-- Label over the app's name. -->
+    <string name="about_app">App</string>
+    <!-- Label over the version number. -->
+    <string name="about_version">Version</string>
+    <!-- Label over: Slow Pixels (David Altizer). -->
+    <string name="about_made_by">Made by</string>
+    <!-- Label over the email address to write to. -->
+    <string name="about_questions">Questions</string>
+    <!-- Label over the one-line privacy summary. -->
+    <string name="about_privacy">Privacy</string>
+    <!-- The privacy summary: two short sentences. -->
+    <string name="about_privacy_value">No internet. Nothing leaves this phone.</string>
+    <!-- Label: how a grown-up leaves the kid screen. -->
+    <string name="about_leave">Leaving the timer</string>
+    <!-- Under it: the padlock button on the kid screen, not the phone's power key. -->
+    <string name="about_leave_value">Hold the lock button at the top left for three seconds.</string>
+    <!-- Label: where the tunes, the characters' sounds and the pictures come from. -->
+    <string name="about_sounds">Sounds and characters</string>
+    <!-- Under it: all made for this app, none recorded or taken from elsewhere. -->
+    <string name="about_sounds_value">Every one is made for this app. Nothing is recorded or borrowed.</string>
+    <!-- Row: opens the privacy policy. -->
+    <string name="doc_privacy">Privacy policy</string>
+    <!-- The privacy policy's screen title: about 19 characters, shorter than the row if need be. -->
+    <string name="doc_privacy_title">Privacy policy</string>
+    <!-- Row: opens the terms of use. -->
+    <string name="doc_terms">Terms of use</string>
+    <!-- The terms' screen title: about 19 characters. -->
+    <string name="doc_terms_title">Terms of use</string>
+    <!-- Row: opens the open-source licence notices. -->
+    <string name="doc_licences">Open-source licences</string>
+    <!-- The licences' screen title: about 19 characters. -->
+    <string name="doc_licences_title">Open-source licences</string>
+    <!-- First line of the privacy policy, terms and licences when the phone isn't in English: they are only in English. -->
+    <string name="doc_in_english">This document is in English.</string>
+    <!-- Row and screen title (about 19 characters): a way to leave a tip. -->
+    <string name="coffee">Buy me a coffee</string>
+    <!-- Sentence at the top of the tip page. %1$s: the app's name. -->
+    <string name="coffee_why">%1$s is free, with no ads or tracking. If it makes your days easier, you can buy me a coffee.</string>
+    <!-- Read out for the QR code. -->
+    <string name="coffee_code">A code that opens slowpixels.com/coffee</string>
+    <!-- Line under the QR code. -->
+    <string name="coffee_scan">Scan it with another phone</string>
+    <!-- First line of the credits, in plain type. The next line, in bold, is the name. -->
+    <string name="credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <!-- Second line of the credits, in bold. -->
+    <string name="credits_by">by David Altizer</string>
+    <!-- Luke 11:9, on three short centred lines (each \n starts one), from a Bible your language's churches know. -->
+    <string name="credits_verse">“Seek and you will find;\nknock and the door\nwill be opened to you.”</string>
+    <!-- Where the verse is from. -->
+    <string name="credits_verse_reference">Luke 11:9</string>
+    <!-- Read out for the arrow at the top left. -->
+    <string name="back">Back</string>
+    <!-- Read out for the scroll bar's up arrow: turns back a page. -->
+    <string name="page_previous">Previous page</string>
+    <!-- Read out for the scroll bar's down arrow: turns to the next page. -->
+    <string name="page_next">Next page</string>
+</resources>

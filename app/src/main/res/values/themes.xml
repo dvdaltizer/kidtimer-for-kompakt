@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plain black-on-white window with no transitions; Compose and MMD draw the rest. -->
+    <style name="Theme.KidTimer" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <!-- MuditaOS holds the Android 12 launch splash for seconds after the first frame; without a preview it opens at once. -->
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>
